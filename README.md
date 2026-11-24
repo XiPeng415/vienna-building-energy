@@ -1,15 +1,11 @@
-# Vienna — building energy and carbon
+# Vienna building energy and carbon — v79 static map
 
-Interactive citywide visualization of 251,332 source building objects. Uses the complete exported map snapshot over HTTP/HTTPS, without the local Vite or SQLite API. Existing map geometry, source attributes, energy results and audit packages are retained. New simulation jobs require the local research environment.
+Interactive original Buildings.city 3D map for 251,332 source building records. The v79 release includes 179,302 whole-building operating-energy scenarios and 24,829 lighting-only estimates, shown as separate energy boundaries. 47,201 records retain missing operating energy. These are research estimates, not utility measurements.
 
-Code attribution: Buildings.city / City-Syntax (MIT); retained LICENSE and CITATION.cff. Data licensing remains source-specific: OpenStreetMap / ODbL 1.0; GBA heights / CC BY-NC 4.0; City of Vienna / CC BY 4.0 (Datenquelle: Stadt Wien - data.wien.gv.at). The GBA-derived dataset is for non-commercial use under its source licence.
+The immutable 30 October 2026 snapshot remains in the existing seven `snapshot-*.bin` parts and `site-manifest.json`. The two `v79-*.bin` parts contain only the v79 browser increment. `python build_site.py` restores and verifies the base snapshot, performs its existing About cleanup, then verifies and applies the v79 increment. GitHub Actions publishes `_site/`. No local API, database, credentials, new simulation jobs, or Python server is needed by the public map.
 
-Large local research databases and bulk exports are omitted from this static visualization package, and their report links are labelled. Local preview: `python -m http.server 8000`.
+`python build_site.py --verify-v79-only` verifies the increment without reconstructing or copying the original snapshot. Do not remove or replace the original snapshot parts.
 
-Published with GitHub Pages from the main branch root. No server or credentials are embedded.
+Website: https://XiPeng415.github.io/vienna-building-energy/?scope=city&metric=eui&boundary=whole
 
-## Deployment package
-
-The complete static site (including all map resources) is stored in numbered snapshot parts. `python build_site.py` verifies each part and every extracted file, then restores the original directory structure to `_site/`. GitHub Actions publishes `_site/` to GitHub Pages. Parts are each below GitHub’s browser upload file limit. The source HTML, CSS and JavaScript are all included in the snapshot.
-
-Website: https://XiPeng415.github.io/vienna-building-energy/
+Code attribution: Buildings.city / City-Syntax (MIT); retained LICENSE and CITATION.cff. Data licensing remains source-specific: OpenStreetMap / ODbL 1.0; GBA heights / CC BY-NC 4.0; City of Vienna / CC BY 4.0 (Datenquelle: Stadt Wien - data.wien.gv.at). The GBA-derived dataset is for non-commercial use under its source licence. Source attributes, geometry, uncertainties, and retained audit reports remain available in the map.

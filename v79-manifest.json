@@ -1,0 +1,732 @@
+{
+  "format": 1,
+  "release": "vienna-energy-map-v79-20261120",
+  "base_source_snapshot": "2026-10-30",
+  "base_archive_sha256": "6607b3618fae36a87abb2d490d648ad5d72141bb4f3467a41964cd577dec640c",
+  "base_site_files": 1727,
+  "archive_bytes": 35424196,
+  "archive_sha256": "fd5d44472dc207da95a9f7db1ae09967df52d49781466deaf9329c74e2cd5bd6",
+  "overlay_files": 133,
+  "overlay_bytes": 52078573,
+  "energy_payload_files": 129,
+  "parts": [
+    {
+      "file": "v79-001.bin",
+      "bytes": 20971520,
+      "sha256": "6164c07b5463adc00e637931074a353bf2e0da0be7e9d9bcd84dc5a5495455b1"
+    },
+    {
+      "file": "v79-002.bin",
+      "bytes": 14452676,
+      "sha256": "e853591343662c44d7ac68943f5f26ad55f3c81d7d89319567348b86f6f639c7"
+    }
+  ],
+  "files": [
+    {
+      "path": "file-view/energy-data-v79/000.js",
+      "bytes": 134191,
+      "sha256": "9e8f9a20377b6ff4de2321802226e77c3295b3db3b5c6eac26253e3e287ec1f1"
+    },
+    {
+      "path": "file-view/energy-data-v79/001.js",
+      "bytes": 134875,
+      "sha256": "426b1b7d46fbbd3fcfa1e70458091b9126490de1c8f91025628b09a1f40f75ae"
+    },
+    {
+      "path": "file-view/energy-data-v79/002.js",
+      "bytes": 127895,
+      "sha256": "75bd4d26df683dba2a32ec1641014a11e536c85802c50142b2890dcaa706a580"
+    },
+    {
+      "path": "file-view/energy-data-v79/003.js",
+      "bytes": 129551,
+      "sha256": "93eb38b6ea1d0e6c13b6641d55ecf84fd76ad72e8e106810d4612338845b99fd"
+    },
+    {
+      "path": "file-view/energy-data-v79/004.js",
+      "bytes": 131895,
+      "sha256": "8237c2b8897dddb6a4391d34d19073f93cc150b892613c55f76dc3befef7a7f9"
+    },
+    {
+      "path": "file-view/energy-data-v79/005.js",
+      "bytes": 136583,
+      "sha256": "c9710d3945ef0c9209687ab639b9bbc332b013ae4cfd4fcbe92d7dc464dfa2fb"
+    },
+    {
+      "path": "file-view/energy-data-v79/006.js",
+      "bytes": 130403,
+      "sha256": "03bf8a400825f747cab4f055338fabbe738712318d67a84a12ddaa5adc2a7aa1"
+    },
+    {
+      "path": "file-view/energy-data-v79/007.js",
+      "bytes": 134475,
+      "sha256": "cd1354fe3edc53050950c12615f6404fca2fd5797196ae7041627b400256aa43"
+    },
+    {
+      "path": "file-view/energy-data-v79/008.js",
+      "bytes": 133787,
+      "sha256": "0744bb95013ba111dbe2b621232a9f5773dd2f3c9597f4e45b9eff51b6708524"
+    },
+    {
+      "path": "file-view/energy-data-v79/009.js",
+      "bytes": 137083,
+      "sha256": "9402a589abbedc621d073b946c05cb8396914b30bdb01b6f443442744e6c71d2"
+    },
+    {
+      "path": "file-view/energy-data-v79/010.js",
+      "bytes": 132259,
+      "sha256": "452a6392ec9abdc2ecff489822535472ff33917ab2824742dc6c49434c00e571"
+    },
+    {
+      "path": "file-view/energy-data-v79/011.js",
+      "bytes": 131563,
+      "sha256": "89a5e10dff79e9bd46212bf4f8fc7dae58ac488a256a3a13e496ecc0c715b768"
+    },
+    {
+      "path": "file-view/energy-data-v79/012.js",
+      "bytes": 128543,
+      "sha256": "9541fee630291d75887d293a4cc681c0f47c9db5542838186c7057c6dee3a223"
+    },
+    {
+      "path": "file-view/energy-data-v79/013.js",
+      "bytes": 132967,
+      "sha256": "7b7bc2eb51103cf50f89ce6d8d1fbc7c8ba6425cc3a58e8af1594e2f0f766c02"
+    },
+    {
+      "path": "file-view/energy-data-v79/014.js",
+      "bytes": 129047,
+      "sha256": "23a3c704e7f17722ba66944d66029d358547b9645109e28849448bc474019055"
+    },
+    {
+      "path": "file-view/energy-data-v79/015.js",
+      "bytes": 133027,
+      "sha256": "1b386b11c9f069a42e17a7cd810ede573af5b3959500b0eece368b2d0d0bb0cf"
+    },
+    {
+      "path": "file-view/energy-data-v79/016.js",
+      "bytes": 129335,
+      "sha256": "4b343c63b347309d1b076f0ee74f29fa92bf96b78065babf7b5ebe5e1e5bc5b7"
+    },
+    {
+      "path": "file-view/energy-data-v79/017.js",
+      "bytes": 132923,
+      "sha256": "021193c5d76d755d7b0ffa28f28b4e536b1cd688080ca88a65de229010496a7a"
+    },
+    {
+      "path": "file-view/energy-data-v79/018.js",
+      "bytes": 132439,
+      "sha256": "767c986e6a51e727bc338fa62b6e80262c860dae5794bb3c69e392b7ef3e9648"
+    },
+    {
+      "path": "file-view/energy-data-v79/019.js",
+      "bytes": 134343,
+      "sha256": "282aad0121be104a55cf6fe36abc48c3bb59f7a3d57d0d2d8dca53bc5b6bee8f"
+    },
+    {
+      "path": "file-view/energy-data-v79/020.js",
+      "bytes": 132007,
+      "sha256": "c4d557b9afba1e804c1365b4ea8e7b5cf4e611dce3bd46cd9ed6e0225ae7a956"
+    },
+    {
+      "path": "file-view/energy-data-v79/021.js",
+      "bytes": 125775,
+      "sha256": "7a8afd4c172cc8f4e73d7f729ac116f43967c8fb5420dbe4c716df9ddf62ca28"
+    },
+    {
+      "path": "file-view/energy-data-v79/022.js",
+      "bytes": 128107,
+      "sha256": "715dbbd7faf8c009d75b5da03ea137f4178659594c7778c341c937de076a9e21"
+    },
+    {
+      "path": "file-view/energy-data-v79/023.js",
+      "bytes": 130835,
+      "sha256": "60066ae1fa5b16a6b8958d35d05e7cbcbcb5d49c79fee5dee63a54b82e1b7dc4"
+    },
+    {
+      "path": "file-view/energy-data-v79/024.js",
+      "bytes": 136231,
+      "sha256": "ca8e0cbc1696004901551c85aed6c7c1854501fe53fa06c14281739c529500da"
+    },
+    {
+      "path": "file-view/energy-data-v79/025.js",
+      "bytes": 126951,
+      "sha256": "c2d0502f414b7a86a2e5611d91d8459ba8f5eb75a115d51f228278fd6097733f"
+    },
+    {
+      "path": "file-view/energy-data-v79/026.js",
+      "bytes": 130995,
+      "sha256": "ed0a9c68ebf21953ead7eb2166a3799eeb9bbd9d97d9dd95d79e8c3cbe7d3881"
+    },
+    {
+      "path": "file-view/energy-data-v79/027.js",
+      "bytes": 134327,
+      "sha256": "ab032501649d1692930825d0eaa6605091020f9515155e4ffdb22cb3828b5a87"
+    },
+    {
+      "path": "file-view/energy-data-v79/028.js",
+      "bytes": 123895,
+      "sha256": "ce7f4553ed5c37ae20366345313f9b15fb5df3d8b32358431e9fc34be53e824d"
+    },
+    {
+      "path": "file-view/energy-data-v79/029.js",
+      "bytes": 134015,
+      "sha256": "78befdd7cc26e35b01c308bb5d84a5d256adb8d4adddbbea3e7feedbb2c96fb1"
+    },
+    {
+      "path": "file-view/energy-data-v79/030.js",
+      "bytes": 131783,
+      "sha256": "c59b6788a2345e9dd19edbe23f4d9f751e7150e6b5dc84feab1dc339519b5cfa"
+    },
+    {
+      "path": "file-view/energy-data-v79/031.js",
+      "bytes": 127303,
+      "sha256": "b938586f57ff2471bffac581f1e0bb899339ecec6115dadc8686f552c8ccd735"
+    },
+    {
+      "path": "file-view/energy-data-v79/032.js",
+      "bytes": 132679,
+      "sha256": "50f3ad35de9f3a549e6f7ec07411fb0a9c262b9a7a21d02603a9cd6747ce5b17"
+    },
+    {
+      "path": "file-view/energy-data-v79/033.js",
+      "bytes": 130435,
+      "sha256": "9042eb890b2a929d237e7c52e604a8b611dd18c72e609aa1adcb11bb71dc34a1"
+    },
+    {
+      "path": "file-view/energy-data-v79/034.js",
+      "bytes": 132251,
+      "sha256": "54b7bc454ba249161ac37b67c0b63d21057656cd66f62ef7b7d5ea428a8847b8"
+    },
+    {
+      "path": "file-view/energy-data-v79/035.js",
+      "bytes": 126803,
+      "sha256": "9ac7d77858d459054d00a557e1574655e35e91b1ace2c36cd8b2821cf9935181"
+    },
+    {
+      "path": "file-view/energy-data-v79/036.js",
+      "bytes": 129887,
+      "sha256": "218de1468b18e9ab6aea0ccaaca44604bd622f1e66e9fa91a61d49abec7bf504"
+    },
+    {
+      "path": "file-view/energy-data-v79/037.js",
+      "bytes": 135075,
+      "sha256": "3dd2d9d5d30994826be736f19c0bdf8a05bd068c0928cad0333e6bea1c28d823"
+    },
+    {
+      "path": "file-view/energy-data-v79/038.js",
+      "bytes": 136395,
+      "sha256": "b7559c31be7b65a4618e220bd4ab70f49ec01d6518ed7d126af12d83baeb241f"
+    },
+    {
+      "path": "file-view/energy-data-v79/039.js",
+      "bytes": 133151,
+      "sha256": "a7e0c77a1bad1eaf09f347edbca53ab98cfb679fccf6411dcb058f6b1149a5b8"
+    },
+    {
+      "path": "file-view/energy-data-v79/040.js",
+      "bytes": 130839,
+      "sha256": "55cfec54fcf29ec6db679b0790c3ae3f254eaa599f5849a9ae93bee71fcd9214"
+    },
+    {
+      "path": "file-view/energy-data-v79/041.js",
+      "bytes": 127775,
+      "sha256": "4987b038f23a1001cf2e6c2c2d48ebbaf6c7c215eefcd2ea0277dcc41ccbbb63"
+    },
+    {
+      "path": "file-view/energy-data-v79/042.js",
+      "bytes": 133731,
+      "sha256": "ec4d32316e73d2c9b0b03d6a1590eacf138eb0b958f14aa0e8da118302d43ddd"
+    },
+    {
+      "path": "file-view/energy-data-v79/043.js",
+      "bytes": 133031,
+      "sha256": "e5a293275622ebdcd92161de198870569f1512a5b25564f9394ae7f30b5a1973"
+    },
+    {
+      "path": "file-view/energy-data-v79/044.js",
+      "bytes": 130775,
+      "sha256": "2f934169067ab0a170fcccfabb8b7f8bdaaafdc14f1b189b7b4a3e37d4589b2f"
+    },
+    {
+      "path": "file-view/energy-data-v79/045.js",
+      "bytes": 131195,
+      "sha256": "081605abfb420e210f8d92a01dd6558ea5cd390e13c4fc73514228028fd8e40b"
+    },
+    {
+      "path": "file-view/energy-data-v79/046.js",
+      "bytes": 135171,
+      "sha256": "1d82f6fd7dbed450c2fd30196b7145c651a3e2e47f680e3dc7ba2ccd77dbac74"
+    },
+    {
+      "path": "file-view/energy-data-v79/047.js",
+      "bytes": 132175,
+      "sha256": "d6545387c610d57f4a978adad61216ed5022f7f6d31a0ffa6039df8c99569c47"
+    },
+    {
+      "path": "file-view/energy-data-v79/048.js",
+      "bytes": 131339,
+      "sha256": "85fdb795274f9cc566607fbd728f94ed49be17f9bc1470e4c5daac9a9e44fb41"
+    },
+    {
+      "path": "file-view/energy-data-v79/049.js",
+      "bytes": 132535,
+      "sha256": "f98ce5f9c1c08c868740b2eebdd7509aefd6a7f8c1d90a0e50017ae0821cc8c8"
+    },
+    {
+      "path": "file-view/energy-data-v79/050.js",
+      "bytes": 128503,
+      "sha256": "cd818c0fde68f44e402f634ffc574e9abd810499b850b9e34a50564faec00e22"
+    },
+    {
+      "path": "file-view/energy-data-v79/051.js",
+      "bytes": 129823,
+      "sha256": "b4697800d9337e54b8922bcc8f954452c5962e22e888d13798336465171aa2ea"
+    },
+    {
+      "path": "file-view/energy-data-v79/052.js",
+      "bytes": 134483,
+      "sha256": "6be20ad8a6645823d767e262b7094bc2dc0ffb5f002a4daf60d1c4a1de45a649"
+    },
+    {
+      "path": "file-view/energy-data-v79/053.js",
+      "bytes": 131591,
+      "sha256": "1b374cf877ea8c366585a599ed89025fd2b3fe87b225bba262327b5275e3269c"
+    },
+    {
+      "path": "file-view/energy-data-v79/054.js",
+      "bytes": 127343,
+      "sha256": "e5ce7fd3d327f5d01ed5e068ea4bc6f524becc154e3b1f5a34135934bc311217"
+    },
+    {
+      "path": "file-view/energy-data-v79/055.js",
+      "bytes": 128203,
+      "sha256": "d2dc4cb3c4c6586531902389be8fc64f1b9a14de38a59ffa1c85dffc8ef28132"
+    },
+    {
+      "path": "file-view/energy-data-v79/056.js",
+      "bytes": 134223,
+      "sha256": "c38e40ba5d94dc2190385f4011a0584ce33abe74a05b0e2ca8094c777580a07c"
+    },
+    {
+      "path": "file-view/energy-data-v79/057.js",
+      "bytes": 131947,
+      "sha256": "bba0a787116c4b37c4bfc7558b8b6b9b6a2074610880fbfbdac35d07a9f09269"
+    },
+    {
+      "path": "file-view/energy-data-v79/058.js",
+      "bytes": 134895,
+      "sha256": "bae951c1038735e03bc807cc91f7d655d1e334fcb5e9fe30c87d9706e305c23f"
+    },
+    {
+      "path": "file-view/energy-data-v79/059.js",
+      "bytes": 131979,
+      "sha256": "2ca25737a4f043f97140358e49179d29fad2d8960a39ef74456b318bb6dcc1ae"
+    },
+    {
+      "path": "file-view/energy-data-v79/060.js",
+      "bytes": 130219,
+      "sha256": "fa204c71931d659598e08f3da8879a40f6db616b17e12bb5336268b073e56825"
+    },
+    {
+      "path": "file-view/energy-data-v79/061.js",
+      "bytes": 133087,
+      "sha256": "319e30c6b1d87e205324be2536a3ff7df17953c364b8778dc54c876b90ae2775"
+    },
+    {
+      "path": "file-view/energy-data-v79/062.js",
+      "bytes": 134611,
+      "sha256": "25a4f91abafcd00ad7bc40e96189d7269adeb8b6008423e404857a60288b1b4c"
+    },
+    {
+      "path": "file-view/energy-data-v79/063.js",
+      "bytes": 129283,
+      "sha256": "dde39c66bc0c87204da1e343ae6bf30ae9349e21d01d0f9d20123bd074336f9c"
+    },
+    {
+      "path": "file-view/energy-data-v79/064.js",
+      "bytes": 123387,
+      "sha256": "6b927b07fd8fc5b73434327f8f7ad89f10bf1d0dcb5ee87fbe086cac4c3a0cd9"
+    },
+    {
+      "path": "file-view/energy-data-v79/065.js",
+      "bytes": 134259,
+      "sha256": "ab534989d1de16601f2e74a9288c58c23e4f5552866734812d418ff34192576b"
+    },
+    {
+      "path": "file-view/energy-data-v79/066.js",
+      "bytes": 129799,
+      "sha256": "2a03780dce0d8e093de0be98a088707efc9f39423f2b55c0ec7aa43b40e56e95"
+    },
+    {
+      "path": "file-view/energy-data-v79/067.js",
+      "bytes": 128435,
+      "sha256": "74198aacdb828a249347cef3750db43602a641941751e1b8b217492868a3d6bd"
+    },
+    {
+      "path": "file-view/energy-data-v79/068.js",
+      "bytes": 130715,
+      "sha256": "ec493b3511b6ecec94a67fd71905ba378ec09494808826bfd4ec011a659d14ae"
+    },
+    {
+      "path": "file-view/energy-data-v79/069.js",
+      "bytes": 128759,
+      "sha256": "71f894f31af60d6c4dce0b563098298e1d91d6ac68ac4112b8dce829253e356e"
+    },
+    {
+      "path": "file-view/energy-data-v79/070.js",
+      "bytes": 135127,
+      "sha256": "b45f62d30f9cdb67807fb173cd88a3448335f0f20c1f103eefe0fcd7e780353e"
+    },
+    {
+      "path": "file-view/energy-data-v79/071.js",
+      "bytes": 132551,
+      "sha256": "b46cfe925d83d7c386c2f360fe12e2c3da908fb350034e104fce48f07580361f"
+    },
+    {
+      "path": "file-view/energy-data-v79/072.js",
+      "bytes": 131055,
+      "sha256": "66a979584397c76b47df04d4f1a763b5b2d132bccbd5ba30582e791208f9e766"
+    },
+    {
+      "path": "file-view/energy-data-v79/073.js",
+      "bytes": 129675,
+      "sha256": "f5d7cf07ddb322ea99b883b740de61177d09e90bf8e82032f86db98d2d850c48"
+    },
+    {
+      "path": "file-view/energy-data-v79/074.js",
+      "bytes": 128291,
+      "sha256": "d824857b1a6b186dda6f34da96e19beb741f7a06c32456a7c48b10cc1f2d3dd9"
+    },
+    {
+      "path": "file-view/energy-data-v79/075.js",
+      "bytes": 135515,
+      "sha256": "6269ea610c5d34db4e91bf1e98842e18ab4dbca87ef91f7af3be56c95aa619fb"
+    },
+    {
+      "path": "file-view/energy-data-v79/076.js",
+      "bytes": 131947,
+      "sha256": "a9bb768ec9fb04722ed0553796cd5206f9caa9491f07629dc8c5cd5deb6f6cac"
+    },
+    {
+      "path": "file-view/energy-data-v79/077.js",
+      "bytes": 135591,
+      "sha256": "39da295fec2317c23cc1e8e923fee22502efa8b143f35e10b3a492ff39495736"
+    },
+    {
+      "path": "file-view/energy-data-v79/078.js",
+      "bytes": 129971,
+      "sha256": "69253bc76c10c2f70bc62386ab6f62fed2670d1a4a5726037963677d0b809f48"
+    },
+    {
+      "path": "file-view/energy-data-v79/079.js",
+      "bytes": 130679,
+      "sha256": "2beaf42b71d75fca004c7815a51e4d5983b49338de3cecff003b34d3700e2022"
+    },
+    {
+      "path": "file-view/energy-data-v79/080.js",
+      "bytes": 133239,
+      "sha256": "1ba96ff8d6ebdc0664d1db0601ea12d7b94a9bb716cebfe72f7df91e67dc845c"
+    },
+    {
+      "path": "file-view/energy-data-v79/081.js",
+      "bytes": 132951,
+      "sha256": "cc2100cdcb01495724a8221018b138b58b243468ffbade8735aab9a0c5f7c1d8"
+    },
+    {
+      "path": "file-view/energy-data-v79/082.js",
+      "bytes": 131423,
+      "sha256": "952da94719381382104edcfeb88998163c3773e37db0669441edc49d970569df"
+    },
+    {
+      "path": "file-view/energy-data-v79/083.js",
+      "bytes": 124259,
+      "sha256": "9a2905732d4b42445a78b333c887ef445347690af0a81d42f91c0aacf78b22ee"
+    },
+    {
+      "path": "file-view/energy-data-v79/084.js",
+      "bytes": 129643,
+      "sha256": "95120f0b07d7d5c37aabf4c7d6c0b4e5ffedc42527da2ab5c6e67cb1dfb75a2b"
+    },
+    {
+      "path": "file-view/energy-data-v79/085.js",
+      "bytes": 127427,
+      "sha256": "8f7697db4a1e79d9a20aac88723379c24abda0e169d4b9387c56b572d7830031"
+    },
+    {
+      "path": "file-view/energy-data-v79/086.js",
+      "bytes": 129695,
+      "sha256": "ee1f3b427ef5020ab6e0ba1c0a4024516879a58677fe8c99d01ed2d686ac9467"
+    },
+    {
+      "path": "file-view/energy-data-v79/087.js",
+      "bytes": 131987,
+      "sha256": "af7f118860c16c52931f337faf51ad6d1ebddd3918ae4f1270e8dd73dda2044f"
+    },
+    {
+      "path": "file-view/energy-data-v79/088.js",
+      "bytes": 126131,
+      "sha256": "6c1ee7100e47470822d5aac0a2e4b625504afbaf511fcf2f1d44f0b3418e0d5a"
+    },
+    {
+      "path": "file-view/energy-data-v79/089.js",
+      "bytes": 134491,
+      "sha256": "62a8c38863bd5fde7e037ab116d8fadc274239417dd16693dd367b5e882df52c"
+    },
+    {
+      "path": "file-view/energy-data-v79/090.js",
+      "bytes": 132139,
+      "sha256": "b7f16fd067a0396f94cebdfbb75c13047ff487072045934fe4b2a9955afb8888"
+    },
+    {
+      "path": "file-view/energy-data-v79/091.js",
+      "bytes": 132471,
+      "sha256": "532cfdf1f239680ebd5581f173cfb6a48a2c35856a1419d80952b37c6ebfd562"
+    },
+    {
+      "path": "file-view/energy-data-v79/092.js",
+      "bytes": 124727,
+      "sha256": "8d23536cc9a2c89a657ad7e65c66bea0564d3e6748828dbc1b4533e413446aec"
+    },
+    {
+      "path": "file-view/energy-data-v79/093.js",
+      "bytes": 130683,
+      "sha256": "0518fd8ace5b55ff53ba53bae268aacb702106bc36c5b6f02338041b06cadb7a"
+    },
+    {
+      "path": "file-view/energy-data-v79/094.js",
+      "bytes": 134171,
+      "sha256": "8862a5a8c40ee339f017a9e34f7d54f5b9260044fa972e01411ee388e650da89"
+    },
+    {
+      "path": "file-view/energy-data-v79/095.js",
+      "bytes": 135075,
+      "sha256": "1d656ef3dfd010f7f79621f9d0c09bc3ab85a8597426814ba646a8276567f000"
+    },
+    {
+      "path": "file-view/energy-data-v79/096.js",
+      "bytes": 127563,
+      "sha256": "c1e4e83354a0b8c4ad4d16a1863b6f7d322336650dffc57d1d21a53cfac873b4"
+    },
+    {
+      "path": "file-view/energy-data-v79/097.js",
+      "bytes": 131811,
+      "sha256": "5d377395a8af2f3770e0dab52b6664b77d1c26584954ef276227ee71bd8dcb2f"
+    },
+    {
+      "path": "file-view/energy-data-v79/098.js",
+      "bytes": 133807,
+      "sha256": "a9691efb5b55ba251f860cbe83d37abb3ebedba41999824c63d7b9be49c4988c"
+    },
+    {
+      "path": "file-view/energy-data-v79/099.js",
+      "bytes": 137451,
+      "sha256": "d3e35df2b1adb4839a83ab9510456b37820f3b18c69238c05b4aac55111cfde2"
+    },
+    {
+      "path": "file-view/energy-data-v79/100.js",
+      "bytes": 132471,
+      "sha256": "14d612721f8defbe3697dab6c9cfa9c7b453aad5b03ae186193f0d53ef35940a"
+    },
+    {
+      "path": "file-view/energy-data-v79/101.js",
+      "bytes": 132547,
+      "sha256": "98f696766b7d030226503411c319475bbdad84a428e17feeb2ad7ad24120ab2d"
+    },
+    {
+      "path": "file-view/energy-data-v79/102.js",
+      "bytes": 126399,
+      "sha256": "eecf9ec09557442a56cb5426ece2a7f35244fd88fd98dcf05ddf3f705bb1eaf7"
+    },
+    {
+      "path": "file-view/energy-data-v79/103.js",
+      "bytes": 132587,
+      "sha256": "66d83854a3bc98939ddf141cc5e13df6b43be7a35ca9ca34329ef68387327e35"
+    },
+    {
+      "path": "file-view/energy-data-v79/104.js",
+      "bytes": 131879,
+      "sha256": "fa66d8cff533b60bb10bd7d9e9431d8facaa32055fbab1047839d23247a04376"
+    },
+    {
+      "path": "file-view/energy-data-v79/105.js",
+      "bytes": 127263,
+      "sha256": "9c4261a859de7b1e03b7971c68bcd2e1cf70d90fadd8b79ca2089e90474c85cd"
+    },
+    {
+      "path": "file-view/energy-data-v79/106.js",
+      "bytes": 134455,
+      "sha256": "1748544330c67c361ca75dce2a1feca7ad11e938107a1014584a18eb2e83c8ca"
+    },
+    {
+      "path": "file-view/energy-data-v79/107.js",
+      "bytes": 128615,
+      "sha256": "fa0c9fe5a058c90bd675432027a0b90a53a1485b97341f2f0ebecce3f49b19e4"
+    },
+    {
+      "path": "file-view/energy-data-v79/108.js",
+      "bytes": 133643,
+      "sha256": "e59e654cff8c9e48d79dbdeb0d9c4d48ab473d27b0b00ed20ee41bb33fef56a5"
+    },
+    {
+      "path": "file-view/energy-data-v79/109.js",
+      "bytes": 129507,
+      "sha256": "fa322cb5ddb0eeaadcb63ca5daaace4bc9384f808556764223dac624748cba3a"
+    },
+    {
+      "path": "file-view/energy-data-v79/110.js",
+      "bytes": 134015,
+      "sha256": "880452d2f23668bbe859f1db5a6172db52587f043f100ca3aa60ad97aa8c5270"
+    },
+    {
+      "path": "file-view/energy-data-v79/111.js",
+      "bytes": 127563,
+      "sha256": "d26fd07a1c0091f1b5270d372408e72afc9e21855186a575ccf55ad94c8e9614"
+    },
+    {
+      "path": "file-view/energy-data-v79/112.js",
+      "bytes": 129279,
+      "sha256": "7ece8a25b5c1d78b4201638b63a9942d0dec5b5e393a5b5b410049b231681a68"
+    },
+    {
+      "path": "file-view/energy-data-v79/113.js",
+      "bytes": 135739,
+      "sha256": "eea1ca69eeca43c886c73f9aca684192d6e0551cae2cf1ebc8f8205e4e20e2bd"
+    },
+    {
+      "path": "file-view/energy-data-v79/114.js",
+      "bytes": 135371,
+      "sha256": "9ddb933689fc86202fba34722340f4d67a3bf1e93a9f32326d1af62f4169a5d2"
+    },
+    {
+      "path": "file-view/energy-data-v79/115.js",
+      "bytes": 132347,
+      "sha256": "a397a75dda428ec4fbc9045bd2f8df79961e4f3c47cb0775687692c87813d313"
+    },
+    {
+      "path": "file-view/energy-data-v79/116.js",
+      "bytes": 133319,
+      "sha256": "8c3afc56d2d423fef0e6cb39a89b786793da49bcb6bd49c7c476ad1ae6783ac3"
+    },
+    {
+      "path": "file-view/energy-data-v79/117.js",
+      "bytes": 130311,
+      "sha256": "15922f6782427e4115b9e916a56b591cd1fe42f2f4e242ce82cc7393cb3e253c"
+    },
+    {
+      "path": "file-view/energy-data-v79/118.js",
+      "bytes": 131063,
+      "sha256": "90f945cb8f4f8231c8e8183112aefa434f78c25bd0e3f47d23c52f55fcbb2a52"
+    },
+    {
+      "path": "file-view/energy-data-v79/119.js",
+      "bytes": 130003,
+      "sha256": "6d1b74be8302d05b4218bdef816a442194f4af516d85b6483aebf04122f342af"
+    },
+    {
+      "path": "file-view/energy-data-v79/120.js",
+      "bytes": 136439,
+      "sha256": "34543320cc41c8c0be82620e1680f91baca33a99317d16ef5fed229f5519ef0c"
+    },
+    {
+      "path": "file-view/energy-data-v79/121.js",
+      "bytes": 126555,
+      "sha256": "3789e5cb9695fab7e8a058aef578990c54395a078043780bf5a7138b92e1f552"
+    },
+    {
+      "path": "file-view/energy-data-v79/122.js",
+      "bytes": 130307,
+      "sha256": "a3e79bf4549aef5d76ff397f543cc76cc2e64cdcd93568344cfab59da02482cd"
+    },
+    {
+      "path": "file-view/energy-data-v79/123.js",
+      "bytes": 128935,
+      "sha256": "63d5647a9c78b649cf7814ef3963e505446dd9d64c188bd1227b0a77c91c6704"
+    },
+    {
+      "path": "file-view/energy-data-v79/124.js",
+      "bytes": 135335,
+      "sha256": "1f52ffd53b645d522d81de9437a0a483227f1ff12a5bc6c41b5a078351d93695"
+    },
+    {
+      "path": "file-view/energy-data-v79/125.js",
+      "bytes": 131607,
+      "sha256": "f8bad18ec59b24999cd79423af01b217ee7592b51b36b98c5865fb54516c29bf"
+    },
+    {
+      "path": "file-view/energy-data-v79/126.js",
+      "bytes": 130039,
+      "sha256": "a8edc6ac9f17f2529bfb330ea66b33ddd0ebf97bd8e65ea8704f04052c6ff5bd"
+    },
+    {
+      "path": "file-view/energy-data-v79/127.js",
+      "bytes": 132111,
+      "sha256": "61994a91af3b83c1babcd25a18bc24114f1ee9ea8addd2725fad50f986daa3f0"
+    },
+    {
+      "path": "file-view/energy-data-v79/index.js",
+      "bytes": 12410413,
+      "sha256": "3141a082dcdfb1883bebbc32150801b7b3b860d91ec21b7b6dad651119a4f755"
+    },
+    {
+      "path": "file-view/main.js",
+      "bytes": 8312283,
+      "sha256": "e7b37c7b14e0d2e6106cae7868d0270c6e02d8c9c9d4355c7b04a70dd95b78f9"
+    },
+    {
+      "path": "index.html",
+      "bytes": 16621,
+      "sha256": "95a043b17bab8a21d1db91f1b5af2f430e775b1bc59a2c091a3f9d0c174782cc"
+    },
+    {
+      "path": "user-data/config.json",
+      "bytes": 1678,
+      "sha256": "2e370cde7275350ae10bb40d24c69b9c4af602e3be342dcb479b052c9a918822"
+    },
+    {
+      "path": "vienna-energy-citywide.html",
+      "bytes": 14516134,
+      "sha256": "261cf5c1501af45a7556e32ad8ccfcfab4ec5a6fab62f668290d3fe9f189cec2"
+    }
+  ],
+  "required_unchanged_files": [
+    {
+      "path": "file-view/main.css",
+      "bytes": 181104,
+      "sha256": "cd8b3c336c260e769a3c8df44428f7c2767a59bc0c9c1292c4c0639be84cdbb9"
+    },
+    {
+      "path": "file-view/file-runtime.js",
+      "bytes": 9627,
+      "sha256": "b306be42d030d65d5c43535b6c384ba8239062d9b8ad0e6feb8a5a62a9d74fb6"
+    },
+    {
+      "path": "file-view/data/manifest.json",
+      "bytes": 139854,
+      "sha256": "242bd52b193b3e40144adbac2a0c39b000ce5923aff21290a2a766a3400e8ac2"
+    },
+    {
+      "path": "file-view/data/summary.js",
+      "bytes": 1926,
+      "sha256": "eace7e8ef70582e5c1a1e83ec24fbe3df6f5c0342fc14dbaebaa15cb9d18f9d7"
+    },
+    {
+      "path": "file-view/data/index.js",
+      "bytes": 12241412,
+      "sha256": "3dbbf46a1914fd4276492da9f6e8cc34efafb60a5db91d490c611d25c1d000ce"
+    }
+  ],
+  "expected_coverage": {
+    "records": 251332,
+    "boundaries": {
+      "full_service_stock_reference": 155326,
+      "missing": 47201,
+      "whole_building_comparable_scenario": 23976,
+      "lighting_only_reference": 24829
+    }
+  },
+  "publication_changes": [
+    "Enable existing static HTTP adapter; preserve original 3D map and HTTP query state.",
+    "Remove About UI as in the previous public release.",
+    "Replace inactive workstation-only ML/simulation URLs with same-site unavailable paths."
+  ]
+}
